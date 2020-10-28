@@ -8,7 +8,7 @@ Note: due to a member withdrawing from the class, we had to take a day to replan
 Our features were finished 24th and everything was pushed back accordingly.
 # Developer Responsibilities
 Jacky: View Bills and add a new Bill with server and reservation ~~(3.34 marks)~~(5 marks)\
-Parham: Edit and view server information such as personal info and passwords~~(3.33 marks)~~(5 marks)\
+Parham: Edit and view server information such as personal info and passwords ~~(3.33 marks)~~(5 marks)\
 ~~Reshma: Book and create a reservation(3.33 marks)~~
 # Use Cases
 ## Bill System
