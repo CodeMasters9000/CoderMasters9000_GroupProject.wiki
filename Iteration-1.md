@@ -7,9 +7,9 @@ Oct 26-28: Complete documentation and hand in\
 Note: due to a member withdrawing from the class, we had to take a day to replan our schedule and features.
 Our features were finished 24th and everything was pushed back accordingly.
 # Developer Responsibilities
-Jacky: View Bills and add a new Bill with server and reservation\
-Parham: Edit and view server information such as personal info and passwords\
-~~Reshma: Book and create a reservation~~
+Jacky: View Bills and add a new Bill with server and reservation ~~(3.34 marks)~~(5 marks)\
+Parham: Edit and view server information such as personal info and passwords~~(3.33 marks)~~(5 marks)\
+~~Reshma: Book and create a reservation(3.33 marks)~~
 # Use Cases
 ## Bill System
 ![](https://camo.githubusercontent.com/23ecdd89a3eced7622a8e80413ba0030afc7bb23/68747470733a2f2f692e696d6775722e636f6d2f764432793279552e706e67)
