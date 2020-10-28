@@ -12,6 +12,7 @@ Parham: Edit and view server information such as personal info and passwords ~~(
 ~~Reshma: Book and create a reservation(3.33 marks)~~
 # Use Cases
 ## Bill System
-![](https://camo.githubusercontent.com/23ecdd89a3eced7622a8e80413ba0030afc7bb23/68747470733a2f2f692e696d6775722e636f6d2f764432793279552e706e67)
+![Jacky's feature](https://user-images.githubusercontent.com/70051867/97414911-cce13c80-18c1-11eb-899f-a808fada2605.JPG)
+
 ## Server Editor
-![](https://upload.wikimedia.org/wikipedia/en/e/ed/Nyan_cat_250px_frame.PNG)
+![Parham's feature](https://user-images.githubusercontent.com/70051867/97414981-e2eefd00-18c1-11eb-9b95-1116f90573ed.JPG)
