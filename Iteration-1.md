@@ -19,5 +19,4 @@ the existing bills. Plus he/she can add a new bill by entering the his/her user 
 ## Server Editor
 ![Parham's feature](https://user-images.githubusercontent.com/70051867/97414981-e2eefd00-18c1-11eb-9b95-1116f90573ed.JPG)
 
-In this feature, server/waiter can change his/her profile information such as name or telephone number. Also, there is link this page that allows him/her
-to change the password of his/her profile by providing the system his/her previous password and the new password.
+In this feature, server/waiter can change his/her profile information such as name or telephone number. Also, there is link on this page that redirects the user to another page in which he/she is allowed to change the password of his/her profile by providing the system his/her previous password and the new password.
