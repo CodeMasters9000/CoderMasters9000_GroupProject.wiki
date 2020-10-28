@@ -1,4 +1,4 @@
-#Scheduling
+# Scheduling
 Oct 5-9: Planning
 Oct 10-11: Construct a DB
 Oct 12-23: Program Coding
