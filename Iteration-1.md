@@ -8,6 +8,6 @@ Note: due to a member withdrawing from the class, we had to take a day to replan
 Our features were finished 24th and everything was pushed back accordingly. 
 # Use Cases
 ## Bill System
-![](https://i.imgur.com/vD2y2yU.png)
+![](https://camo.githubusercontent.com/23ecdd89a3eced7622a8e80413ba0030afc7bb23/68747470733a2f2f692e696d6775722e636f6d2f764432793279552e706e67)
 ## Server Editor
 ![](https://upload.wikimedia.org/wikipedia/en/e/ed/Nyan_cat_250px_frame.PNG)
