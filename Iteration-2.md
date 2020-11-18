@@ -54,3 +54,13 @@ Parham: Edit table status to reserve a table ~~(5 marks)~~ (10 marks)\
 
 1. How to protect the system from other servers to not modify someone else&#39;s assigned table?
 2. Will we provide higher quality so that servers can change the status of tables from a link on the map of the restaurant? This way they don&#39;t have to look for the table Id in the list of tables.
+
+
+
+# Sequence Diagrams
+
+## Tables page
+![SeqDiagram1](https://user-images.githubusercontent.com/70051867/99515337-a99a3200-2941-11eb-8583-092c3fd3ee13.JPG)
+
+## Editing Table's status
+![SeqDiagram2](https://user-images.githubusercontent.com/70051867/99515366-b61e8a80-2941-11eb-946c-eda72b4b2d30.JPG)
