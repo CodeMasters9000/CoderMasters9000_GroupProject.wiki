@@ -64,3 +64,8 @@ Parham: Edit table status to reserve a table ~~(5 marks)~~ (10 marks)\
 
 ## Editing Table's status
 ![SeqDiagram2](https://user-images.githubusercontent.com/70051867/99515366-b61e8a80-2941-11eb-946c-eda72b4b2d30.JPG)
+
+
+# Risk Register
+![Risk Register](https://user-images.githubusercontent.com/70051867/99525652-fa645780-294e-11eb-9606-df4712e9bcb9.JPG)
+
