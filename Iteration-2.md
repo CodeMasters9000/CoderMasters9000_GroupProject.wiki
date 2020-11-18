@@ -4,10 +4,10 @@ Nov 4-7: Creating DAO, Mapper, and view for tables status\
 Nov 7-9: Creating the controller\
 Nov 10-12: Fixing the referential integrity and other bugs related to database\
 Nov 12-14: Unit and Integration testing\
-Nov 14-18: Documentation\
+Nov 14-18: Documentation
 
 # Developer Responsibilities
-~~Jacky: View Bills and add a new Bill with server and reservation (5 marks)~~\
+~~Jacky: Checkout (5 marks)~~\
 Parham: Edit table status to reserve a table ~~(5 marks)~~ (10 marks)\
 
 # Use Cases
