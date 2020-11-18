@@ -1,14 +1,14 @@
 # Scheduling
-Nov 1-7: Planning\
-Oct 10-11: Construct a DB\
-Oct 12-23: Program Coding\
-Oct 24: Testing implementations\
-Oct 26-28: Complete documentation and hand in\
-Note: due to a member withdrawing from the class, we had to take a day to replan our schedule and features.
-Our features were finished 24th and everything was pushed back accordingly.
+Nov 1-3: Planning and analysis of the feature at hand\
+Nov 4-7: Creating DAO, Mapper, and view for tables status\
+Nov 7-9: Creating the controller\
+Nov 10-12: Fixing the referential integrity and other bugs related to database\
+Nov 12-14: Unit and Integration testing\
+Nov 14-18: Documentation\
+
 # Developer Responsibilities
 ~~Jacky: View Bills and add a new Bill with server and reservation (5 marks)~~\
-Parham: Edit and view server information such as personal info and passwords ~~(5 marks)~~ (10 marks)\
+Parham: Edit table status to reserve a table ~~(5 marks)~~ (10 marks)\
 
 # Use Cases
 ## Edit Table Status
