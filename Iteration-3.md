@@ -40,14 +40,14 @@ and no one else has access to the system under his/her name.
 2-If the user is not logged in and tries to access the system pages using context, he/she will be redirected to the log in page and is asked to log in first.  
 
 
-**Priority: ** 
-It is of high priority to make sure the right user is logged in.
-**Channel to actor:** 
-Via PC based and internet connection
+**Priority:**
+It is of high priority to make sure the right user is logged in.  
+**Channel to actor:**
+Via PC based and internet connection  
 **Secondary actors:** 
-Developer of this feature.
+Developer of this feature.  
 **Open issues:**
-No open issues
+No open issues  
 
 
 # Blackbox Test
