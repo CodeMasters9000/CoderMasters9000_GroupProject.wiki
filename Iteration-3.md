@@ -28,7 +28,7 @@ Parham: Login and homepage feature (10 marks)
 
 **Scenario:**    
 1- User runs the program.  
-2- He/She goes to login page and enters his/her credentials and logs into the system.  
+2- He/She goes to login page and enters his/her credentials and logs into the system.(Inputs on the log in page is case sensitive)  
 3- He/she can use any feature of the system that he/she needs.  
 4- He/She doesn't need to login again until he/she selects the logout button on the homepage.  
 5- Lets say, his/her shift ends and would like to log out of the system, he/she logs out
